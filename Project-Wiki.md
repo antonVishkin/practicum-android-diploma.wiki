@@ -24,3 +24,5 @@ layout elements naming in camelCase: `<elment><What><It><Doing> "btnCreateList"`
 - делается пр на слитие ветки в девелоп и отправляется на ревью(таску на доске стоит подвинуть на ревью хз работает ли в гитхабе автоматика)
 - можно делать следующую задачу
 
+
+[Как создавать отдельную ветку](https://github.com/antonVishkin/practicum-android-diploma/wiki/%D0%9A%D0%B0%D0%BA-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%B2%D0%B0%D1%82%D1%8C-%D0%BE%D1%82%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%83%D1%8E-%D0%B2%D0%B5%D1%82%D0%BA%D1%83-%D0%B2-%D1%81%D1%82%D1%83%D0%B4%D0%B8%D0%B8)
