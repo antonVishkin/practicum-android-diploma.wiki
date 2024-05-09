@@ -11,7 +11,7 @@ layout elements naming in camelCase:
 
 ## FAQ:
 ### флоу работы с задачами:
-- есть пулл задач 
+- есть пулл задач на спринт в столбце ToDo
 - каждый из этого пула берёт задачу на себя делается как на скрине
 
 <img width="1277" alt="Снимок экрана 2024-05-09 в 14 35 25" src="https://github.com/antonVishkin/practicum-android-diploma/assets/111130114/7e591e22-6cd4-45cc-848e-33a1648a3d79">
