@@ -2,7 +2,7 @@
 
 branches naming: `<prefix>-<number>-<what>_<you_doing> "hhp-1-fragment_main_creation"`
 
-layout elements naming in camelCase: <elment><What><It><Doing>
+layout elements naming in camelCase: `<elment><What><It><Doing> "btnCreateList"`
 
 
 ## Code Review Rules:
